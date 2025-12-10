@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   </head>
+<body>
+    <header id="header">
+        <div class="logo">
+            <a href="#" >
+                <img src="Logo.webp" class="logo"></a> <p class="text-logo">Идея ремонта</p>
+            </div>
+           
+            
+        </div>
+        <nav class="nav">
+            <a href="#header">Главная</a>
+            <a href="#block1">О компании</a>
+            <a href="#block2">Услуги</a>
+            <a href="#block3">Галерея</a>
+            <a href="#block4">Заявка</a>
+            <a href="#block5">Контакты</a>
+            
+        </nav>
+    </header>
+       <main>
+        <section class="content_block1" id="block1">
+            <div >    
+                <img src="1.webp" class="photo1" >
+            </div>
+            <div class="text-content">
+                <h1>Ремонт и отделка квартир "под ключ"!</h1>
+                <p>Ремонт - долгий и трудоемкий процесс! Чтобы избежать потери времени, лишних средств и получить ожидаемый результат, обратитесь к профессионалам.<br>Наши мастера сделают по вашему звказу качественный ремонт квартиры, офиса или другого помещения. Применяя только качественные материалы и строго соблюдая технологии, справимся с самым сложным проектом.<br> Знаем все о ремонте, поможем решить любую задачу!</p>
+            </div>
+        </section>
+            <h2 class="text-card">Виды предлагаемых услуг</h2>
+
+        <section class="content_block2" id="block2">
+           
+            <div class="card">
+                <img src="11.webp" class="cardImg">
+                <h3>Косметический</h3>
+                <p>Выполнение части работ или ремонт отдельных помещений<br>Срок 1-2 недели</p><br>
+                <span class="text-many">от 2500 руб/м2.
+                <button class="block-button">Получить смету</button>
+            </div>
+
+            <div class="card">
+                <img src="2.jpg" class="cardImg">
+                <h3>Комплексный</h3>
+                <p>Выполнение большей части работ на объекте.<br>Срок 3-4 недели</p><br>
+                <span class="text-many">от 3500 руб/м2.
+                <button class="block-button">Рассчитать стоимость</button>
+            </div>
+            
+
+            <div class="card">
+                <img src="3.jpg" class="cardImg">
+                <h3>Дизайнерский</h3>
+                <p>Комплексная работа по дизайн проекту<br>Срок 4-6 недель</p><br><br>
+                <span class="text-many">от 5500 руб/м2.
+                <button class="block-button">Узнать больше</button>
+            </div>     
+        </section> 
+
+         <section class="content_block3" id="block3">
+            <h2 class="text-card">Фото наших последних работ:</h2>
+            <div class="photo-block3">
+                <div class="photo-card">
+
+                    <div class="card">
+                        <img src="4.jpg" class="photo">
+                        <p class="label">ул. Псковская, д.3</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="5.jpg" class="photo">
+                        <p class="label">ул. Возрождения, д.35</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="6.jpg" class="photo">
+                        <p class="label">ул. Леденцова, д.7</p>
+                    </div>
+                    
+                </div>
+                
+                <div class="photo-card">
+
+                    <div class="card">
+                        <img src="7.jpg" class="photo">
+                        <p class="label">п. Майский </p>
+                    </div>
+
+                    <div class="card">
+                        <img src="8.jpg" class="photo">
+                        <p class="label">ул. Ленинградская, д.109</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="9.jpg" class="photo">
+                        <p class="label">ул. Ярославская, д.25</p>
+                    </div>
+                    
+                </div>
+        
+            </div>
+        </section>
+        <section class="content_block4" id="block4">
+             <h2 class="text-card">Оставить заявку на ремонт</h2>
+            <div class="form_block4">
+               
+                <form action="#" method="POST">
+                    <div class="blockInput">
+                        <label for="name" class="labeltext">Введите имя:</label><br>
+                        <input type="text" name="name" placeholder="Иван" class="inputPole"><br>
+                    </div>
+
+                    <div class="blockInput">
+                        <label for="surname" class="labeltext">Введите фамилию:</label><br>
+                        <input type="text" name="surname" placeholder="Иванов" class="inputPole"><br>
+                    </div>
+
+                    <div class="blockInput">
+                        <label for="phone" class="labeltext">Введите номер телефона</label><br>
+                        <input type="tel" name="phone" placeholder="+79517470001" class="inputPole"><br>
+                    </div>
+                    
+                    <div class="blockInput">
+                        <label for="email" class="labeltext">Введите почту:</label><br> 
+                        <input type="text" name="name"  placeholder="oleg498@mail.ru" class="inputPole" ><br> 
+                    </div>
+                    
+                    <div class="blockInput">
+                      <button type="submit" class="btn">Отправить</button>
+                    </div>
+                </form>
+                <form action="#" method="POST">
+                    <div class="blockInput">
+                        <label for="message" class="labeltext">Ваши пожелания:</label><br> <br>
+                        <textarea name="message" rows="14" cols="150" placeholder="Опишите задачу, метраж, количество комнат, вид ремонта..." class="inputPole2"></textarea><br>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="content_block5" id="block5">
+        
+             <div class="contact-info" >
+                <h2 class="contact-title">Наши контакты</h2>
+                <p class="contact-subtitle">Свяжитесь с нами любым удобным способом</p>
+            
+                <div class="contact-items">
+                
+                    <div class="contact-text">
+                        <h3>Адрес</h3>
+                        <p>г. Вологда, ул. Карла Маркса д. 31</p>
+                    </div>                   
+               
+                    <div class="contact-text">
+                        <h3>Телефон</h3>
+                        <a href="tel:+74951234567">+7 (951) 747-0001</a>
+                        <p>Пн-Пт: 9:00 - 17:00</p>
+                    </div>                             
+               
+                    <div class="contact-text">
+                        <h3>Email</h3>
+                        <a href="mailto:idea_remonta@mail.ru">idea_remonta@mail.ru</a>
+                        <p>Отвечаем в течение 24 часов</p>
+                    </div>                              
+                
+                    <div class="contact-text">
+                        <h3>Режим работы</h3>
+                        <p>Понедельник - Пятница: 9:00 - 17:00</p>
+                        <p>Суббота: 10:00 - 16:00</p>
+                    </div>
+              
+                </div>
+            </div>
+            <div class="maps">
+                <p class="text_maps">Мы находимся здесь:</p><br><br>
+                <img src="https://static-maps.yandex.ru/1.x/? ll=39.91607,59.229708&size=600,400&z=15&l=map&pt=39.91607,59.229708,pm2orgl&apikey=1f6fefe9-1fe0-4ec7-ab65-1e87f2edc576"
+                  width="600"
+                  height="400"><br>
+                  <p class="text_maps">Ждем Вас в нашем офисе!</p>
+            </div>
+        </section>  
+
+    </main>
+   <footer class="block">
+        <div class="listLink">
+            <nav>
+                <a href="#"><img src="up.png" alt="" class="socialImg up"></a>
+            </nav>
+        </div>
+            <p class="footer_text">&copy; Идея ремонта. Все права защищены! </p>
+        <div class="socialMedia">
+            <a href="#"><img src="yt.png" alt="" class="socialImg yt"></a>
+            <a href="#"><img src="tg.png" alt="" class="socialImg tg"></a>
+            <a href="#"><img src="vk.png" alt="" class="socialImg vk"></a>
+        </div>
+    </footer>
+
+</body>
+</html>
